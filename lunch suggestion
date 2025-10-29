@@ -1,0 +1,9 @@
+a = str(input())
+b = int(input())
+if a == "cloudy":
+    print("Soup")
+else:
+    if a =="sunny" and b>25:
+        print("Salad")
+    else:
+        print("Sandwich")
